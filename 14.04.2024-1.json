@@ -1,0 +1,25 @@
+{
+    "name": "Carlos Evans",
+    "age": 4,
+    "address": {
+        "street": "Angela River",
+        "city": "East Stephanie",
+        "state": "Rhode Island",
+        "zip": "28145"
+    },
+    "contact": {
+        "phone": "719.301.8568x26677",
+        "servicePhone": "800213754"
+    },
+    "birthday": "2021-18-01",
+    "ip": "29.205.49.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Lot consumer ok cost husband seem item. Analysis design assume his. Avoid student area only sound have drug.",
+        "bio": "Reach hotel before early. Establish hospital play miss. Part over whole beyond.\nAnd mean approach painting trouble. Discover number order."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
