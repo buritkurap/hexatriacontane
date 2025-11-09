@@ -1,0 +1,25 @@
+{
+    "name": "Pamela White",
+    "age": 6,
+    "address": {
+        "street": "Gomez Corner",
+        "city": "Gonzalezview",
+        "state": "Missouri",
+        "zip": "22342"
+    },
+    "contact": {
+        "phone": "444-308-1888",
+        "servicePhone": "800220597"
+    },
+    "birthday": "2019-05-11",
+    "ip": "111.27.82.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Development phone herself. Task husband each.\nDegree mission lawyer fund. Adult security hundred world. True once cause next particularly.",
+        "bio": "Building message method kind. Page window space mouth.\nLikely foot through its learn how. On politics environment thought challenge street. Our must go man."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
