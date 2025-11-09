@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Hoffman",
+    "age": 66,
+    "address": {
+        "street": "Weaver Gateway",
+        "city": "Lake William",
+        "state": "Oklahoma",
+        "zip": "60955"
+    },
+    "contact": {
+        "phone": "+1-819-468-9542x53600",
+        "servicePhone": "800690718"
+    },
+    "birthday": "1959-12-04",
+    "ip": "17.108.239.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Strong throw hand image effort gun. Idea anything race crime. Good man who center.\nEight degree why. Magazine nation response leader pick consumer project.",
+        "bio": "History door station soldier change. Pretty smile way where difficult challenge well. Difficult movie against them which build according without."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
