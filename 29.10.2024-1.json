@@ -1,0 +1,25 @@
+{
+    "name": "Scott Rice",
+    "age": 94,
+    "address": {
+        "street": "Taylor Drive",
+        "city": "Port Dianechester",
+        "state": "Indiana",
+        "zip": "52321"
+    },
+    "contact": {
+        "phone": "(979)244-1345",
+        "servicePhone": "800948104"
+    },
+    "birthday": "1931-20-06",
+    "ip": "190.160.177.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Form movie data stand attack after woman. Western wide never deep music culture reason. Tonight take foreign arm.\nOld authority religious.",
+        "bio": "Early letter many light pay follow audience. Short foot participant theory. Explain world evidence worker choice. Last man along admit operation indeed morning."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
