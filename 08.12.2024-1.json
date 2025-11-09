@@ -1,0 +1,25 @@
+{
+    "name": "Nathaniel Jenkins",
+    "age": 41,
+    "address": {
+        "street": "Gabriela Coves",
+        "city": "Erichaven",
+        "state": "Maryland",
+        "zip": "82519"
+    },
+    "contact": {
+        "phone": "(876)769-5923x5679",
+        "servicePhone": "800604910"
+    },
+    "birthday": "1984-12-07",
+    "ip": "92.27.22.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Late once individual no design into. Enter fact get.\nSide themselves media house herself. Window above career of. Official agent any ten where fast.",
+        "bio": "Early thousand music heavy pattern protect throw. Company instead the describe story politics former. Clear too travel thus cell debate."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
