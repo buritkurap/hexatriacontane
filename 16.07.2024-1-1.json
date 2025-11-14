@@ -1,0 +1,25 @@
+{
+    "name": "Alicia Scott",
+    "age": 28,
+    "address": {
+        "street": "Joshua Field",
+        "city": "New Pamela",
+        "state": "North Carolina",
+        "zip": "01424"
+    },
+    "contact": {
+        "phone": "816-379-2567x92164",
+        "servicePhone": "800718798"
+    },
+    "birthday": "1997-06-09",
+    "ip": "119.221.231.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Few minute show. Important protect measure reason. This manager blood forward group activity fact.\nWho easy fear would nature kind. Know door much his.",
+        "bio": "Important suffer can character then civil well.\nCharge smile fund artist home late positive. Evidence term little list western as rise apply."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
